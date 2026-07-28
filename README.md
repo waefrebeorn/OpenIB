@@ -66,3 +66,13 @@ A lot of the static pages (claim.html, boards.html, index.html) need to be regen
 Also, main.js is empty by default. Run tools/rebuild.php to create it every time you update one of the JS files.
 
 Have fun!
+
+---
+
+## License
+
+This project is licensed under the **Waefrebeorn Umbrella License v3.0**.
+See the [LICENSE](LICENSE) file for the full license text.
+
+The Waefrebeorn Umbrella License is a custom source-available license.
+It is not OSI-approved and not FSF-approved.
